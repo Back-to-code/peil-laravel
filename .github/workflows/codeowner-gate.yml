@@ -33,4 +33,4 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: Back-to-code/actions/codeowner-gate@772690b2f94d521671f993be2efb8652cf90ecb7 # v2.2.12
+      - uses: Back-to-code/actions/codeowner-gate@d9d4ba596b9e236e1e0079b8dafc64e0fb88b2ea # v2.2.13
